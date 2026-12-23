@@ -22,3 +22,4 @@ Bill of material
 Shop: Local hobby shop
 <img width="962" height="493" alt="image" src="https://github.com/user-attachments/assets/f3f2e81c-522f-4c0a-b71e-7ea184093114" />
 
+Used Chatgpt for write up and helping with troubleshooting minor issues
