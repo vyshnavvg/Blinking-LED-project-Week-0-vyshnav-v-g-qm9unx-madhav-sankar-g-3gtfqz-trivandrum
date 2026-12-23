@@ -14,3 +14,5 @@ https://github.com/user-attachments/assets/ea86c381-20bc-4fc5-885d-3c29ff52b566
 
 <img width="2252" height="4000" alt="20261029_114512" src="https://github.com/user-attachments/assets/c61ebf0e-1473-4d6d-b857-a5147a179118" />
 
+
+The board  uses an astable multivibrator: two transistors switch on and off in turn, while two capacitors and their associated resistors control the timing. The red and blue LEDs light alternately while power is connected.
