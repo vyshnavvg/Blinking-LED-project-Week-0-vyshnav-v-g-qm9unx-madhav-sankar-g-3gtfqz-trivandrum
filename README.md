@@ -3,10 +3,12 @@ A two-LED astable multivibrator circuit. It uses two transistors and two capacit
 
 This project helps beginner electronics students understand how a circuit can produce a repeating signal without a microcontroller. The alternating red and blue LEDs make transistor switching visible, so students can observe the effect of changing the timing components.
 
+<img width="2252" height="4000" alt="20261223_222452" src="https://github.com/user-attachments/assets/37629791-fc68-4777-a671-e846c127eeb2" />
 
 <img width="1080" height="1440" alt="image-1798045040020" src="https://github.com/user-attachments/assets/3176757e-9358-42c1-9c9f-0eafb8a3654e" />
 
 Demo:
+
 https://github.com/user-attachments/assets/ea86c381-20bc-4fc5-885d-3c29ff52b566
 
 Kicad diagrams
