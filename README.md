@@ -8,6 +8,7 @@ This project helps beginner electronics students understand how a circuit can pr
 
 https://github.com/user-attachments/assets/ea86c381-20bc-4fc5-885d-3c29ff52b566
 
+Kicad diagrams
 <img width="4000" height="2252" alt="20261029_114427" src="https://github.com/user-attachments/assets/f7f4bab3-906b-493a-9900-52d4a54e1baf" />
 
 <img width="4000" height="2252" alt="20261029_114427" src="https://github.com/user-attachments/assets/c79f6c97-5607-4a2a-8db3-1544228ec49c" />
@@ -16,3 +17,8 @@ https://github.com/user-attachments/assets/ea86c381-20bc-4fc5-885d-3c29ff52b566
 
 
 The board  uses an astable multivibrator: two transistors switch on and off in turn, while two capacitors and their associated resistors control the timing. The red and blue LEDs light alternately while power is connected.
+
+Bill of material
+Shop: Local hobby shop
+<img width="962" height="493" alt="image" src="https://github.com/user-attachments/assets/f3f2e81c-522f-4c0a-b71e-7ea184093114" />
+
